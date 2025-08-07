@@ -405,6 +405,7 @@ function scaleImage(img, ctx) {
     img.height * ratio
   );
 }
+
 ScrollTrigger.create({
   trigger: "#page>canvas",
   pin: true,
