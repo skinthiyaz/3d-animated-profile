@@ -17,25 +17,26 @@ body {
   position: relative;
   height: 100vh;
   width: 100vw; 
-  background-color: #f1f1f1;
+  background-color: transparent;
 }
 #page1 {
   position: relative;
   height: 100vh;
   width: 100vw;
-  background-color: #f1f1f1;
+  background-color: transparent;
 }
 #page2 {
   position: relative;
   height: 100vh;
   width: 100vw;
-  background-color: #f1f1f1;
+  background-color: transparent;
 }
 #page3 {
+  z-index:11;
   position: relative;
   height: 100vh;
   width: 100vw;
-  background-color: #f1f1f1;
+  background-color: transparent;
 }
 canvas {
   position: relative;
